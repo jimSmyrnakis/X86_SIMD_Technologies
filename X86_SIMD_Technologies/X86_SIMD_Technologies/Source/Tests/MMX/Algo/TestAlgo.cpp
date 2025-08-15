@@ -28,3 +28,22 @@ void MMX_TestMinMax(void)
 void MMX_TestMinMax_Timed(void) {
     // for implementing in the future 
 }
+
+
+void MMX_TestCaculateMean(void)
+{
+    const int n = NUM_ELEMENTS;
+    UInt8* x = new UInt8[n];
+    srand(SRAND_SEED);
+    for (int i = 0; i < n; i++)
+        x[i] = rand() % 256;
+    bool rc1, rc2;
+    UInt32 sum_x1 = 0, sum_x2 = 0;
+    double mean_x1 = 0, mean_x2 = 0;
+    rc1 = CaculateMean(x, n, &sum_x1, &mean_x1);
+    rc2 = MMX_CaculateMean(x, n, &sum_x2, &mean_x2);
+    printf("\nResults for MmxCalcMean()\n");
+    printf("rc1: %d sum_x1: %u mean_x1: %12.6lf\n", rc1, sum_x1, mean_x1);
+    printf("rc2: %d sum_x2: %u mean_x2: %12.6lf\n", rc2, sum_x2, mean_x2);
+    delete[] x;
+}

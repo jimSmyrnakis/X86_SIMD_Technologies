@@ -145,3 +145,17 @@ void MMX_TestMultiplyWord(void) {
     printf("prod_lo: %s\n", prod_lo.ToString_i32(buff, sizeof(buff)));
     printf("prod_hi: %s\n", prod_hi.ToString_i32(buff, sizeof(buff)));
 }
+
+void MMX_TestDotProductWord(void) {
+    MMXValue a, b, dotprod;
+    char buff[256];
+    a.i16[0] =  1;      b.i16[0] = -2;
+    a.i16[1] = -2;      b.i16[1] =  4;
+    a.i16[2] = -3;      b.i16[2] = -8;
+    a.i16[3] =  4;      b.i16[3] = 16;
+    MMX_DotProductWord(a, b, &dotprod);
+    printf("\nResults for MmxMulSignedWord_\n");
+    printf("a: %s\n", a.ToString_i16(buff, sizeof(buff)));
+    printf("b: %s\n\n", b.ToString_i16(buff, sizeof(buff)));
+    printf("dotprod: %s\n", dotprod.ToString_i32(buff, sizeof(buff)));
+}

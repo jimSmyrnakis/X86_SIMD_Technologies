@@ -56,9 +56,12 @@ enum MMXShiftOperation : UInt32
 	MMX_SHLL_DWORD	,
 	MMX_SHRL_DWORD	,
 	MMX_SHLA_DWORD	,
-	MMX_SHRA_DWORD	
+	MMX_SHRA_DWORD	,
+
+	
 };
 
 extern "C" MMXValue MMX_Add(MMXValue a, MMXValue b, MMXAddOperation operation);
 extern "C" bool MMX_Shift(MMXValue a, MMXShiftOperation operation, Int32 count, MMXValue* result);
 extern "C" void MMX_MultiplyWord(MMXValue a, MMXValue b, MMXValue* res_lo, MMXValue* res_hi);
+extern "C" void MMX_DotProductWord(MMXValue a, MMXValue b, MMXValue* res);

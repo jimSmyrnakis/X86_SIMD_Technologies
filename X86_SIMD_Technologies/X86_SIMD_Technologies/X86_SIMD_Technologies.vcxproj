@@ -128,7 +128,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Source\MMX\Algo\MinMax.cpp" />
+    <ClCompile Include="Source\MMX\Algo\Algo.cpp" />
     <ClCompile Include="Source\MMX\MMX_ToString.cpp" />
     <ClCompile Include="Source\Tests\MMX\Algo\TestAlgo.cpp" />
     <ClCompile Include="Source\Tests\MMX\TestMMX.cpp" />
@@ -143,8 +143,10 @@
     <ClInclude Include="Source\Tests\MMX\TestMMX.hpp" />
   </ItemGroup>
   <ItemGroup>
+    <MASM Include="Source\MMX\Algo\MMX_CaculateMean.asm" />
     <MASM Include="Source\MMX\Algo\MMX_MinMax.asm" />
     <MASM Include="Source\MMX\MMX_Add.asm" />
+    <MASM Include="Source\MMX\MMX_DotProductWord.asm" />
     <MASM Include="Source\MMX\MMX_MultiplyWord.asm" />
     <MASM Include="Source\MMX\MMX_Shift.asm" />
   </ItemGroup>

@@ -11,7 +11,7 @@ MaxValPackedQ byte 0    , 0    , 0   , 0    , 0    , 0    , 0    , 0
 MMX_MinMax proc
 	push ebp 
 	mov ebp , esp
-
+	push ebx
 	;if ((n < NMIN) || ((n & 0x0f) != 0))
     ;    return false;
 	mov eax , [ebp + 12]; load n
@@ -103,6 +103,7 @@ BadState:
 
 quit:
 	emms
+	pop ebx
 	mov esp , ebp
 	pop ebp
 	ret 

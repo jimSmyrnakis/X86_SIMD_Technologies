@@ -9,5 +9,7 @@ int main()
 	//MMX_TestShiftWord();
 	//MMX_TestShiftDWord();
 	//MMX_TestMultiplyWord();
-	MMX_TestMinMax();
+	//MMX_TestMinMax();
+	//MMX_TestCaculateMean();
+	MMX_TestDotProductWord();
 }

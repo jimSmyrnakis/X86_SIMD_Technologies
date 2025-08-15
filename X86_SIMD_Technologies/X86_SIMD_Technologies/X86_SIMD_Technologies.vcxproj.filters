@@ -24,7 +24,7 @@
     <ClCompile Include="Source\Tests\MMX\TestMMX.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Source\MMX\Algo\MinMax.cpp">
+    <ClCompile Include="Source\MMX\Algo\Algo.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Source\Tests\MMX\Algo\TestAlgo.cpp">
@@ -62,6 +62,12 @@
       <Filter>Source Files</Filter>
     </MASM>
     <MASM Include="Source\MMX\Algo\MMX_MinMax.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\MMX\Algo\MMX_CaculateMean.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\MMX\MMX_DotProductWord.asm">
       <Filter>Source Files</Filter>
     </MASM>
   </ItemGroup>
