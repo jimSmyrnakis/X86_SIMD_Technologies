@@ -2,6 +2,7 @@
 #include <iostream>
 #include "Tests/MMX/TestMMX.hpp"
 #include "Tests/MMX/Algo/TestAlgo.hpp"
+#include "Tests/SSE/TestSSE.hpp"
 int main()
 {
     //MMX_TestAddBytes();
@@ -11,5 +12,18 @@ int main()
 	//MMX_TestMultiplyWord();
 	//MMX_TestMinMax();
 	//MMX_TestCaculateMean();
-	MMX_TestDotProductWord();
+	//MMX_TestDotProductWord();
+
+
+	//SSE Scalar Functions Testing
+	//SSE_TestScalarSimpleMaths_SPFP();
+	//SSE_TestScalarSimpleMaths_DPFP();
+	//Test_SSECompares_SPFP();
+	//Test_SSECompares_DPFP();
+	//TEST_SSE_ScalarConvertion();
+	//Test_SSE_SPFP_ShereVolumeArea();
+	//Test_SSE_SPFP_Parallelograms();
+
+	
+	return 0;
 }

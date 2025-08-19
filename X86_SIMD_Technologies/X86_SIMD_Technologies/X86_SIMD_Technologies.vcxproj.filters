@@ -24,10 +24,16 @@
     <ClCompile Include="Source\Tests\MMX\TestMMX.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Source\MMX\Algo\Algo.cpp">
+    <ClCompile Include="Source\MMX\Algo\MMX_Algo.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Source\Tests\MMX\Algo\TestAlgo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Tests\SSE\TestSSE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\SSE\Algo\SSE_Algo.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
@@ -50,6 +56,15 @@
     <ClInclude Include="Source\Tests\MMX\Algo\ThreadTimer.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Source\SSE\SSE.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Tests\SSE\TestSSE.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\SSE\Algo\Algo.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <MASM Include="Source\MMX\MMX_Add.asm">
@@ -68,6 +83,24 @@
       <Filter>Source Files</Filter>
     </MASM>
     <MASM Include="Source\MMX\MMX_DotProductWord.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\SSE\SSE_ScalarSimpleMaths.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\SSE\SSE_ScalarCompares.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\SSE\MXCSR.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\SSE\SSE_ScalarConvertion.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\SSE\Algo\SSE_SPFP_CalcSphereAreaVolume.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\SSE\Algo\SSE_SPFP_Parallelograms.asm">
       <Filter>Source Files</Filter>
     </MASM>
   </ItemGroup>

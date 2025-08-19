@@ -1,14 +1,2 @@
-﻿  Assembling Source\MMX\MMX_DotProductWord.asm...
-  Assembling Source\MMX\MMX_MultiplyWord.asm...
-  Assembling Source\MMX\MMX_Shift.asm...
-  Algo.cpp
-  MMX_ToString.cpp
-  TestAlgo.cpp
-C:\Users\User\Desktop\Projects\X86_SIMD_Technologies\X86_SIMD_Technologies\X86_SIMD_Technologies\Source\MMX\MMX_ToString.cpp(84,3): warning C4477: 'sprintf_s' : format string '%llu' requires an argument of type 'unsigned __int64', but variadic argument 1 has type 'UInt16 *'
-C:\Users\User\Desktop\Projects\X86_SIMD_Technologies\X86_SIMD_Technologies\X86_SIMD_Technologies\Source\MMX\MMX_ToString.cpp(84,3): warning C4313: 'sprintf_s': '%u' in format string conflicts with argument 1 of type 'UInt16 *'
-C:\Users\User\Desktop\Projects\X86_SIMD_Technologies\X86_SIMD_Technologies\X86_SIMD_Technologies\Source\MMX\MMX_ToString.cpp(117,3): warning C4477: 'sprintf_s' : format string '%llx' requires an argument of type 'unsigned __int64', but variadic argument 1 has type 'UInt16 *'
-C:\Users\User\Desktop\Projects\X86_SIMD_Technologies\X86_SIMD_Technologies\X86_SIMD_Technologies\Source\MMX\MMX_ToString.cpp(117,3): warning C4313: 'sprintf_s': '%x' in format string conflicts with argument 1 of type 'UInt16 *'
-  TestMMX.cpp
-  X86_SIMD_Technologies.cpp
-  Generating Code...
+﻿  X86_SIMD_Technologies.cpp
   X86_SIMD_Technologies.vcxproj -> C:\Users\User\Desktop\Projects\X86_SIMD_Technologies\X86_SIMD_Technologies\Debug\X86_SIMD_Technologies.exe
