@@ -1,4 +1,5 @@
 #pragma once
+#ifdef _MSC_VER 
 
 typedef __int8 Int8;
 typedef __int16 Int16;
@@ -9,3 +10,10 @@ typedef unsigned __int8 UInt8;
 typedef unsigned __int16 UInt16;
 typedef unsigned __int32 UInt32;
 typedef unsigned __int64 UInt64;
+
+#define VECTOR_ALLIGN _declspec(align(16))
+
+#else 
+#error "The code is not supported for gcc / linux or other compilers than microsoft visual c++ compiler :) !!!"
+#endif 
+

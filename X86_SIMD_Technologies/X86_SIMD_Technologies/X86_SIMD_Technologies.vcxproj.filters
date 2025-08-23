@@ -36,6 +36,12 @@
     <ClCompile Include="Source\SSE\Algo\SSE_Algo.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Source\SSE\SSE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Tests\SSE\Algo\SSE_Algo_Test.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Source\MMX\MMX.hpp">
@@ -63,6 +69,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Source\SSE\Algo\Algo.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Tests\SSE\Algo\Algo.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
@@ -101,6 +110,18 @@
       <Filter>Source Files</Filter>
     </MASM>
     <MASM Include="Source\SSE\Algo\SSE_SPFP_Parallelograms.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\SSE\SSE_Packed_F32Maths.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\SSE\SSE_Packed_F32Compare.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\SSE\SSE_Packed_Convert.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Source\SSE\Algo\SSE_Packed_LeastSquares.asm">
       <Filter>Source Files</Filter>
     </MASM>
   </ItemGroup>

@@ -28,4 +28,7 @@ extern "C" typedef struct
 extern "C" bool SSE_SPFP_Parallelograms(PARALLELOGRAMD* pdata, int n);
 extern "C" double DegToRad;
 extern "C" int SizeofPdataX86_;
+extern "C" double SSE_LsEpsilon ;
 extern "C" void SetParallelogramsData(PARALLELOGRAMD* pdata, double a, double b, double alpha);
+//ABI (Application Binary Interface )
+extern "C" bool SSE_Packed_LeastSquares(const double* x, const double* y, Int32 n, double* m, double* b);

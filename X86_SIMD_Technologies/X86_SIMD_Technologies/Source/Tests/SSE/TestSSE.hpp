@@ -14,6 +14,13 @@ void Test_SSECompares_SPFP(void);
 void Test_SSECompares_DPFP(void);
 void TEST_SSE_ScalarConvertion(void);
 
+
+void Test_SSE_Packed_F32(void);
+void Test_SSE_Packed_F32Compare(void);
+void Test_SSE_Packed_ConvertF32(void);
+void Test_SSE_Packed_ConvertF64(void);
+void Test_SSE_Packed_Mat4Mul(void);
+
 //algorithms test
 
 void Test_SSE_SPFP_ShereVolumeArea(void);

@@ -131,8 +131,10 @@
     <ClCompile Include="Source\MMX\Algo\MMX_Algo.cpp" />
     <ClCompile Include="Source\MMX\MMX_ToString.cpp" />
     <ClCompile Include="Source\SSE\Algo\SSE_Algo.cpp" />
+    <ClCompile Include="Source\SSE\SSE.cpp" />
     <ClCompile Include="Source\Tests\MMX\Algo\TestAlgo.cpp" />
     <ClCompile Include="Source\Tests\MMX\TestMMX.cpp" />
+    <ClCompile Include="Source\Tests\SSE\Algo\SSE_Algo_Test.cpp" />
     <ClCompile Include="Source\Tests\SSE\TestSSE.cpp" />
     <ClCompile Include="Source\X86_SIMD_Technologies.cpp" />
   </ItemGroup>
@@ -145,6 +147,7 @@
     <ClInclude Include="Source\Tests\MMX\Algo\TestAlgo.hpp" />
     <ClInclude Include="Source\Tests\MMX\Algo\ThreadTimer.hpp" />
     <ClInclude Include="Source\Tests\MMX\TestMMX.hpp" />
+    <ClInclude Include="Source\Tests\SSE\Algo\Algo.hpp" />
     <ClInclude Include="Source\Tests\SSE\TestSSE.hpp" />
   </ItemGroup>
   <ItemGroup>
@@ -154,9 +157,13 @@
     <MASM Include="Source\MMX\MMX_DotProductWord.asm" />
     <MASM Include="Source\MMX\MMX_MultiplyWord.asm" />
     <MASM Include="Source\MMX\MMX_Shift.asm" />
+    <MASM Include="Source\SSE\Algo\SSE_Packed_LeastSquares.asm" />
     <MASM Include="Source\SSE\Algo\SSE_SPFP_CalcSphereAreaVolume.asm" />
     <MASM Include="Source\SSE\Algo\SSE_SPFP_Parallelograms.asm" />
     <MASM Include="Source\SSE\MXCSR.asm" />
+    <MASM Include="Source\SSE\SSE_Packed_Convert.asm" />
+    <MASM Include="Source\SSE\SSE_Packed_F32Compare.asm" />
+    <MASM Include="Source\SSE\SSE_Packed_F32Maths.asm" />
     <MASM Include="Source\SSE\SSE_ScalarCompares.asm" />
     <MASM Include="Source\SSE\SSE_ScalarConvertion.asm" />
     <MASM Include="Source\SSE\SSE_ScalarSimpleMaths.asm" />
