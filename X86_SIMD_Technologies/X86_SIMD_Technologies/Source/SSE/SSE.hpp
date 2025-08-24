@@ -105,5 +105,5 @@ typedef float Mat4f[16];
 
 void Mat4f_SetLine(Mat4f* dest, int line, float a, float b, float c, float d);
 void Mat4f_Print(Mat4f src, const char* title);
-extern "C" void SSE_Packed_Mat4Mul(Mat4f* dest, const Mat4f src1, const Mat4f src2);
+extern "C" void SSE_Packed_Mat4F32_Mul(Mat4f* dest, const Mat4f src1, const Mat4f src2);
 

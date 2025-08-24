@@ -204,29 +204,4 @@ SSE_Packed_F32dot proc
 SSE_Packed_F32dot endp
 
 
-
-SSE_Packed_Mat4Mul proc
-	push ebp
-	mov ebp , esp
-	push ebx
-
-	mov eax , dword ptr[ebp + 12]; src1
-	mov edx , dword ptr[ebp + 16]; src2
-
-	; xmm0 - xmm3 will be used for destination matrix
-	movaps xmm0 , [eax +  0] ; line 0
-	movaps xmm1 , [eax + 16] ; line 1
-	movaps xmm2 , [eax + 32] ; line 2
-	movaps xmm3 , [eax + 48] ; line 3
-
-	@@:
-		
-	@@:
-
-	pop ebx
-	mov esp , ebp 
-	pop ebp
-	ret
-SSE_Packed_Mat4Mul endp
-
 end

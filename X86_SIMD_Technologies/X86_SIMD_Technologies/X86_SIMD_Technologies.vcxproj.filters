@@ -124,5 +124,8 @@
     <MASM Include="Source\SSE\Algo\SSE_Packed_LeastSquares.asm">
       <Filter>Source Files</Filter>
     </MASM>
+    <MASM Include="Source\SSE\SSE_Packed_MatrixF32.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
   </ItemGroup>
 </Project>

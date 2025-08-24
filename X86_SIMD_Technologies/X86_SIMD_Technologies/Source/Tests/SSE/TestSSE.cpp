@@ -363,8 +363,8 @@ void Test_SSE_Packed_Mat4Mul(void)
     Mat4f_SetLine(&m_src2, 1, 14, -5, 2, 9);
     Mat4f_SetLine(&m_src2, 2, 10, 9, 3, 6);
     Mat4f_SetLine(&m_src2, 3, 2, 11, -14, 13);
-    SSE_Packed_Mat4Mul(&m_des1, m_src1, m_src2);
-    SSE_Packed_Mat4Mul(&m_des2, m_src1, m_src2);
+    SSE_Packed_Mat4F32_Mul(&m_des1, m_src1, m_src2);
+    SSE_Packed_Mat4F32_Mul(&m_des2, m_src1, m_src2);
     printf("\nResults for SsePfpMatrix4x4Multiply()\n");
     Mat4f_Print(m_src1, "\nMatrix m_src1\n");
     Mat4f_Print(m_src2, "\nMatrix m_src2\n");
